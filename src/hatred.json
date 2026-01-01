@@ -372,5 +372,361 @@
         "reason": "If the Lleech has poisoned the Heretic then the Lleech dies, the Heretic remains poisoned."
       }
     ]
+  },
+  {
+    "id": "alsaahir",
+    "hatred": [
+      {
+        "id": "Vizier",
+        "reason": "The Storyteller doesn't declare the Vizier is in play."
+      }
+    ]
+  },
+  {
+    "id": "banshee",
+    "hatred": [
+      {
+        "id": "Leviathan",
+        "reason": "Each night*, the Leviathan chooses an alive good player (different to previous nights): a chosen Banshee dies & gains their ability."
+      },
+      {
+        "id": "Riot",
+        "reason": "Each night*, Riot chooses an alive good player (different to previous nights): a chosen Banshee dies & gains their ability."
+      },
+      {
+        "id": "Vortox",
+        "reason": "If the Vortox kills the Banshee, all players learn that the Banshee has died."
+      }
+    ]
+  },
+  {
+    "id": "princess",
+    "hatred": [
+      {
+        "id": "Al-Hadikhia",
+        "reason": "If the Princess nominated & executed a player on their 1st day, no one dies to the Al-Hadikhia tonight."
+      },
+      {
+        "id": "Cannibal",
+        "reason": "If the Cannibal nominated, executed, & killed the Princess today, the Demon doesn’t kill tonight."
+      }
+    ]
+  },
+  {
+    "id": "villageidiot",
+    "hatred": [
+      {
+        "id": "Boffin",
+        "reason": "If there is a spare token, the Boffin can give the Demon the Village Idiot ability."
+      },
+      {
+        "id": "Pit-Hag",
+        "reason": "If there is a spare token, the Pit-Hag can create an extra Village Idiot. If so, the drunk Village Idiot might change."
+      }
+    ]
+  },
+  {
+    "id": "hatter",
+    "hatred": [
+      {
+        "id": "Legion",
+        "reason": "If Legion is created, all evil players become Legion. If Legion is in play, the Hatter has no ability."
+      },
+      {
+        "id": "Leviathan",
+        "reason": "The Leviathan cannot enter play after day 5."
+      },
+      {
+        "id": "Lil' Monsta",
+        "reason": "If the Hatter dies and the Demon chooses Lil' Monsta, they also choose a Minion to become."
+      },
+      {
+        "id": "Summoner",
+        "reason": "If the Summoner creates a second living Demon, deaths tonight are arbitrary."
+      }
+    ]
+  },
+  {
+    "id": "ogre",
+    "hatred": [
+      {
+        "id": "Boffin",
+        "reason": "The Demon cannot have the Ogre ability."
+      },
+      {
+        "id": "Pit-Hag",
+        "reason": "If the Pit-Hag turns an evil player into the Ogre, they cannot turn good due to their own ability."
+      },
+      {
+        "id": "Recluse",
+        "reason": "If the Recluse registers as evil to the Ogre, the Ogre learns that they are evil."
+      },
+      {
+        "id": "Spy",
+        "reason": "The Spy registers as evil to the Ogre."
+      }
+    ]
+  },
+  {
+    "id": "plaguedoctor",
+    "hatred": [
+      {
+        "id": "Baron",
+        "reason": "If the Storyteller would gain the Baron ability, up to two players become Outsiders."
+      },
+      {
+        "id": "Boomdandy",
+        "reason": "If the Storyteller would gain the Boomdandy ability, a player becomes the Boomdandy."
+      },
+      {
+        "id": "Evil Twin",
+        "reason": "If the Storyteller would gain the Evil Twin ability, a player becomes the Evil Twin."
+      },
+      {
+        "id": "Fearmonger",
+        "reason": "If the Storyteller would gain the Fearmonger ability, a Minion gains it, and learns this."
+      },
+      {
+        "id": "Goblin",
+        "reason": "If the Storyteller would gain the Goblin ability, a Minion gains it, and learns this."
+      },
+      {
+        "id": "Marionette",
+        "reason": "If the Storyteller would gain the Marionette ability, one of the Demon's good neighbors becomes the Marionette."
+      },
+      {
+        "id": "Scarlet Woman",
+        "reason": "If the Storyteller would gain the Scarlet Woman ability, a Minion gains it, and learns this."
+      },
+      {
+        "id": "Spy",
+        "reason": "If the Storyteller would gain the Spy ability, a Minion gains it, and learns this."
+      },
+      {
+        "id": "Wraith",
+        "reason": "If the Storyteller would gain the Wraith ability, a Minion gains it, and learns this."
+      }
+    ]
+  },
+  {
+    "id": "zealot",
+    "hatred": [
+      {
+        "id": "Cannibal",
+        "reason": "If the Cannibal gains the Zealot ability, the Cannibal learns this."
+      },
+      {
+        "id": "Legion",
+        "reason": "The Zealot might register as evil to Legion."
+      },
+      {
+        "id": "Vizier",
+        "reason": "The Zealot might register as evil to the Vizier."
+      }
+    ]
+  },
+  {
+    "id": "boffin",
+    "hatred": [
+      {
+        "id": "Alchemist",
+        "reason": "If the Alchemist has the Boffin ability, the Alchemist does not learn what ability the Demon has."
+      },
+      {
+        "id": "Cult Leader",
+        "reason": "If the Demon has the Cult Leader ability, they cannot turn good due to this ability."
+      },
+      {
+        "id": "Drunk",
+        "reason": "The Demon cannot have the Drunk ability."
+      },
+      {
+        "id": "Goon",
+        "reason": "If the Demon has the Goon ability, they cannot turn good due to this ability."
+      },
+      {
+        "id": "Heretic",
+        "reason": "The Demon cannot have the Heretic ability."
+      },
+      {
+        "id": "Ogre",
+        "reason": "The Demon cannot have the Ogre ability."
+      },
+      {
+        "id": "Politician",
+        "reason": "The Demon cannot have the Politician ability."
+      },
+      {
+        "id": "Village Idiot",
+        "reason": "If there is a spare token, the Boffin can give the Demon the Village Idiot ability."
+      }
+    ]
+  },
+  {
+    "id": "organgrinder",
+    "hatred": [
+      {
+        "id": "Alchemist",
+        "reason": "If the Alchemist has the Organ Grinder ability, the Organ Grinder is in play. If both are sober, both are drunk."
+      },
+      {
+        "id": "Butler",
+        "reason": "If the Organ Grinder is causing eyes closed voting, the Butler may raise their hand to vote but their vote is only counted if their master voted too."
+      }
+    ]
+  },
+  {
+    "id": "summoner",
+    "hatred": [
+      {
+        "id": "Alchemist",
+        "reason": "The Alchemist‑Summoner does not get bluffs, and chooses which Demon but not which player."
+      },
+      {
+        "id": "Clockmaker",
+        "reason": "The Summoner registers as the Demon to the Clockmaker."
+      },
+      {
+        "id": "Courtier",
+        "reason": "If the living Summoner has no ability, the Storyteller has the Summoner ability."
+      },
+      {
+        "id": "Engineer",
+        "reason": "If the living Summoner is removed from play, the Storyteller has the Summoner ability."
+      },
+      {
+        "id": "Hatter",
+        "reason": "If the Summoner creates a second living Demon, deaths tonight are arbitrary."
+      },
+      {
+        "id": "Kazali",
+        "reason": "If the Summoner creates a second living Demon, deaths tonight are arbitrary."
+      },
+      {
+        "id": "Legion",
+        "reason": "If Legion is summoned, all evil players become Legion."
+      },
+      {
+        "id": "Lord of Typhon",
+        "reason": "If a Lord of Typhon is summoned, they must neighbor a Minion & their other neighbor becomes an evil Minion."
+      },
+      {
+        "id": "Marionette",
+        "reason": "If there would be a Marionette in play, they enter play after the Demon & must start as their neighbor."
+      },
+      {
+        "id": "Pit-Hag",
+        "reason": "If the Summoner creates a second living Demon, deaths tonight are arbitrary."
+      },
+      {
+        "id": "Poppy Grower",
+        "reason": "If the Poppy Grower is alive on the 3rd night, the Summoner chooses which Demon but not which player."
+      },
+      {
+        "id": "Preacher",
+        "reason": "If the living Summoner has no ability, the Storyteller has the Summoner ability."
+      },
+      {
+        "id": "Pukka",
+        "reason": "The Summoner may summon a Pukka on the 2nd night instead of the 3rd."
+      },
+      {
+        "id": "Zombuul",
+        "reason": "If the Summoner summons a dead player into the Zombuul, the Zombuul has already died once."
+      }
+    ]
+  },
+  {
+    "id": "vizier",
+    "hatred": [
+      {
+        "id": "Alsaahir",
+        "reason": "The Storyteller doesn't declare the Vizier is in play."
+      },
+      {
+        "id": "Courtier",
+        "reason": "If the Vizier loses their ability, they learn this, and cannot die during the day."
+      },
+      {
+        "id": "Fearmonger",
+        "reason": "The Vizier wakes with the Fearmonger, learns who they choose and cannot choose to immediately execute that player."
+      },
+      {
+        "id": "Investigator",
+        "reason": "The Storyteller doesn't declare the Vizier is in play."
+      },
+      {
+        "id": "Lil' Monsta",
+        "reason": "If the Vizier is babysitting Lil' Monsta, they die when executed."
+      },
+      {
+        "id": "Magician",
+        "reason": "If the Vizier is in play, the Magician has no ability but is immune to the Vizier's ability."
+      },
+      {
+        "id": "Politician",
+        "reason": "The Politician might register as evil to the Vizier."
+      },
+      {
+        "id": "Preacher",
+        "reason": "If the Vizier loses their ability, they learn this, and cannot die during the day."
+      },
+      {
+        "id": "Zealot",
+        "reason": "The Zealot might register as evil to the Vizier."
+      }
+    ]
+  },
+  {
+    "id": "wraith",
+    "hatred": [
+      {
+        "id": "Alchemist",
+        "reason": "An Alchemist‑Wraith has no Wraith ability and a Wraith is in play; after each execution a living Alchemist‑Wraith may publicly guess a living player as the Wraith, and if correct the Demon must choose the Wraith tonight."
+      },
+      {
+        "id": "Magician",
+        "reason": "After each execution, the living Magician may publicly guess a living player as the Wraith, and if correct the Demon must choose the Wraith tonight."
+      },
+      {
+        "id": "Plague Doctor",
+        "reason": "If the Storyteller would gain the Wraith ability, a Minion gains it and learns this."
+      }
+    ]
+  },
+  {
+    "id": "Yaggababble",
+    "hatred": [
+      {
+        "id": "Exorcist",
+        "reason": "If the Exorcist chooses the Yaggababble, the Yaggababble does not kill tonight."
+      }
+    ]
+  },
+  {
+    "id": "kazali",
+    "hatred": [
+      {
+        "id": "Bounty Hunter",
+        "reason": "If the Kazali turns the Bounty Hunter into a Minion, an evil Townsfolk is not created."
+      },
+      {
+        "id": "Marionette",
+        "reason": "If there would be a Marionette in play, they enter play after the Demon & must start as their neighbor."
+      },
+      {
+        "id": "Summoner",
+        "reason": "If the Summoner creates a second living Demon, deaths tonight are arbitrary."
+      }
+    ]
+  },
+  {
+    "id": "lordoftyphon",
+    "hatred": [
+      {
+        "id": "Summoner",
+        "reason": "If a Lord of Typhon is summoned, they must neighbor a Minion & their other neighbor becomes an evil Minion."
+      }
+    ]
   }
 ]
